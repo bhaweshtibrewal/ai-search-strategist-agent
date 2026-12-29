@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "AI Search Strategist Agent"
+abstract: "AI Search Strategist Agent: an open-source AI crew member for Claude Code and any agent that reads AGENTS.md. Job title: AI Search Strategist. It maps buyer questions to answer-first pages with sourced facts and schema, ranks work by distance to being named and lints drafts. Apache-2.0."
+authors:
+  - given-names: "Bhawesh"
+    family-names: "Tibrewal"
+repository-code: "https://github.com/bhaweshtibrewal/ai-search-strategist-agent"
+url: "https://github.com/bhaweshtibrewal/xtarvrse-skills"
+license: Apache-2.0
+version: "0.1.0"
+date-released: 2026-12-30
+keywords:
+  - "AI Search Strategist AI agent"
+  - "AI search strategy"
+  - "answer engine optimization"
+  - "answer-first content"
+  - "ai search strategist agent skill"
+  - "Claude Code skill"
+  - "AI crew member"
+  - "open-source AI agent"
+  - "AI agent skill"
+  - "Agent Skills format"
+  - "Claude skill"
+  - "ChatGPT skill"
+  - "Gemini skill"
+  - "Codex skill"
+  - "AGENTS.md"

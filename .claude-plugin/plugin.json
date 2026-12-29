@@ -1,0 +1,22 @@
+{
+  "name": "ai-search-strategist-agent",
+  "description": "Plans content that gets a brand quoted and linked by AI answer engines: a buyer question map, answer-first page briefs, first-party facts, page types with matching schema, a quality gate for pages at scale and fixes ranked by distance to being named. Use when you want ChatGPT, Perplexity, Gemini or Google AI answers to quote and link a brand, plan answer-first pages, write AEO or GEO page briefs or check templated pages for thin content.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Bhawesh Tibrewal"
+  },
+  "homepage": "https://github.com/bhaweshtibrewal/ai-search-strategist-agent",
+  "repository": "https://github.com/bhaweshtibrewal/ai-search-strategist-agent",
+  "license": "Apache-2.0",
+  "keywords": [
+    "seo",
+    "agent skill",
+    "xtarvrse",
+    "AEO",
+    "GEO",
+    "answer engine optimization",
+    "AI search",
+    "LLM citations",
+    "content strategy"
+  ]
+}

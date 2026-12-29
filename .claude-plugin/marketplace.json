@@ -1,0 +1,14 @@
+{
+  "name": "ai-search-strategist-agent",
+  "description": "Plans content that gets a brand quoted and linked by AI answer engines: a buyer question map, answer-first page briefs, first-party facts, page types with matching schema, a quality gate for pages at scale and fixes ranked by distance to being named. Use when you want ChatGPT, Perplexity, Gemini or Google AI answers to quote and link a brand, plan answer-first pages, write AEO or GEO page briefs or check templated pages for thin content.",
+  "owner": {
+    "name": "Bhawesh Tibrewal"
+  },
+  "plugins": [
+    {
+      "name": "ai-search-strategist-agent",
+      "source": "./",
+      "description": "Plans content that gets a brand quoted and linked by AI answer engines: a buyer question map, answer-first page briefs, first-party facts, page types with matching schema, a quality gate for pages at scale and fixes ranked by distance to being named. Use when you want ChatGPT, Perplexity, Gemini or Google AI answers to quote and link a brand, plan answer-first pages, write AEO or GEO page briefs or check templated pages for thin content."
+    }
+  ]
+}
