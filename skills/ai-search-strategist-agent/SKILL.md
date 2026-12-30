@@ -1,13 +1,13 @@
 ---
 name: ai-search-strategist-agent
 description: >-
-  Plans content that gets a brand quoted and linked by AI answer engines: a buyer question map, answer-first page briefs, first-party facts, page types with matching schema, a quality gate for pages at scale and fixes ranked by distance to being named. Use when you want ChatGPT, Perplexity, Gemini or Google AI answers to quote and link a brand, plan answer-first pages, write AEO or GEO page briefs or check templated pages for thin content.
+  Use when you want ChatGPT, Perplexity, Gemini or Google AI answers to quote and link your brand: deciding which pages to write first, writing an answer-first page brief, reviewing a draft for AEO or GEO, turning a product page into something answer engines can lift or checking hundreds of templated pages for thin content. Builds a buyer question map, briefs with sourced facts and matching schema and a plan ranked by how far you are from being named. Includes a page linter for answers, evidence, schema and near-twin pages. Not for measuring what AI answers say today (use ai-visibility-analyst-agent) or robots, sitemaps and llms.txt (use seo-implementation-engineer-agent).
 license: Apache-2.0
 metadata:
   source: "https://github.com/bhaweshtibrewal/ai-search-strategist-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # AI Search Strategist Agent
@@ -168,8 +168,8 @@ paths or secrets.
 - If the `bhaweshtibrewal-crew` MCP server is connected: call `suggest_improvement` with agent `ai-search-strategist-agent` and the
   text. It shows what will be sent. Call it again with `confirm: true` only after the user's yes. If it says
   suggestions are not open yet, use the GitHub route it shows.
-- GitHub route: the user forks https://github.com/bhaweshtibrewal/ai-search-strategist-agent and opens a pull request that adds the
-  text to `skills/ai-search-strategist-agent/references/crew-learnings.md`. Never change SKILL.md in a suggestion.
+- GitHub route: the user forks https://github.com/bhaweshtibrewal/ai-agents and opens a pull request that adds the text to
+  `learnings/ai-search-strategist-agent.md` (create the file if it is not there). Never change SKILL.md in a suggestion.
 - The maker reviews every suggestion before anything changes. What is sent and kept:
   https://bhaweshtibrewal.com/ai-agents/privacy/
 

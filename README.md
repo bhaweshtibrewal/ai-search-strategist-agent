@@ -1,25 +1,104 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="AI Search Strategist Agent: Map buyer questions to answer-first pages that AI engines cite. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img src="assets/header-light.png" alt="AI Search Strategist Agent: Map buyer questions to answer-first pages that AI engines cite. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # AI Search Strategist Agent: AI agent skill
 
-[![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3B82F6?style=flat-square)](LICENSE) [![version: 0.1.0](https://img.shields.io/badge/version-0.1.0-8B5CF6?style=flat-square)](CHANGELOG.md) [![Checks](https://img.shields.io/github/actions/workflow/status/bhaweshtibrewal/ai-search-strategist-agent/check.yml?style=flat-square&label=checks)](https://github.com/bhaweshtibrewal/ai-search-strategist-agent/actions/workflows/check.yml) [![GitHub stars](https://img.shields.io/github/stars/bhaweshtibrewal/ai-search-strategist-agent?style=flat-square&logo=github&color=E8B25B)](https://github.com/bhaweshtibrewal/ai-search-strategist-agent/stargazers) [![Last commit](https://img.shields.io/github/last-commit/bhaweshtibrewal/ai-search-strategist-agent?style=flat-square&color=10B981)](https://github.com/bhaweshtibrewal/ai-search-strategist-agent/commits/main) [![format: Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-F97316?style=flat-square)](skills/ai-search-strategist-agent/SKILL.md)
+<h3>Shape your pages so AI answers can quote them, before you publish.</h3>
 
-**Works with**
+Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white)
+<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.2.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/ai-search-strategist-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
 
-[Install](#quick-install) · [MCP](#use-it-over-mcp) · [What it does](#what-it-does) · [First run](#first-run) · [Use it with](#use-it-with) · [Examples](#example-prompts) · [When to use it](#when-to-use-it) · [All crew members](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [Connect with Bhawesh](#about-the-maker)
+<h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">All 115 AI agents</a></h3>
+
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of page_lint.py: seven findings on a vague guide, then none after the rewrite." width="100%"></picture></p>
 
 </div>
 
 Plans content that gets a brand quoted and cited by AI answer engines: answer-first page blocks, first-party facts, page types with matching schema, a quality gate for pages at scale and fixes ranked by distance to being named. Use when writing or auditing pages for AI answers.
 
 It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
+
+## What it does
+
+<h3>Finds pages that are near twins</h3>
+
+<img align="right" src="assets/row-1.svg" alt="Finds pages that are near twins: a captured run" width="470">
+
+It compares every pair of pages and names the ones that only swap a word, before you publish hundreds of them.
+
+<br clear="all">
+
+<h3>A product page says its limits</h3>
+
+<img align="right" src="assets/row-2.svg" alt="A product page says its limits: a captured run" width="470">
+
+It asks a product page to say what the product does not do, so an answer engine does not have to guess.
+
+<br clear="all">
+
+<h3>Schema that fits the page</h3>
+
+<img align="right" src="assets/row-3.svg" alt="Schema that fits the page: a captured run" width="470">
+
+Name the page type and it tells you when the structured data is missing or is the wrong kind.
+
+<br clear="all">
+
+<h3>Wrong facts come first</h3>
+
+<img align="right" src="assets/row-4.svg" alt="Wrong facts come first: quoted from the worked example" width="470">
+
+The plan is ranked by how far you are from being named, so a false answer is fixed before a new page is written.
+
+<br clear="all">
+
+**What it won't do:** measuring what AI answers say today (use the [AI Visibility Analyst Agent](https://github.com/bhaweshtibrewal/ai-visibility-analyst-agent)) or robots, sitemaps and llms.txt (use the [SEO Implementation Engineer Agent](https://github.com/bhaweshtibrewal/seo-implementation-engineer-agent)).
+
+<details>
+<summary><b>Everything it does, in full</b></summary>
+
+The AI Search Strategist agent plans the content that makes AI assistants quote a brand and link to it.
+
+1. **Question map.** Real buyer questions grouped into one page per intent, each with a page type.
+2. **Ranked plan.** Gaps ordered by distance to being named: wrong facts first, then named but not linked, then
+   missing on category and problem questions.
+3. **Page briefs.** A copyable brief per page: title, H1, the first answer, sections, sourced facts, schema and
+   funnel links.
+4. **Draft lint.** `page_lint.py` checks answer blocks, evidence, funnel links, near twins and schema fit. Text or
+   JSON output.
+5. **Scale gate.** A four-part gate so templated pages are never thin.
+6. **Measurement note.** A fixed prompt set per question with named, linked, wrong-fact and absent labels.
+7. **Third-party placement check.** A dated policy check before any plan to post on someone else's site: owned assets
+   yes, borrowed authority no.
+8. **Self-setup.** On first use it reads `.crew/profile.md` and `.crew/ai-search-strategist-agent.md`, detects what it
+   can and asks at most 5 questions with defaults (never a secret, never over your edits).
+
+A worked invented example ships in `references/worked-example.md`.
+
+</details>
+
+<details>
+<summary><b>Repeat the runs on this page</b></summary>
+
+Every terminal on this page is a captured run of the files in this repo. Nothing in it was edited, long lines are only
+wrapped. To repeat them:
+
+```bash
+git clone https://github.com/bhaweshtibrewal/ai-search-strategist-agent
+cd ai-search-strategist-agent/examples
+python3 ../skills/ai-search-strategist-agent/scripts/page_lint.py before/guide.md --product-links /pricing
+python3 ../skills/ai-search-strategist-agent/scripts/page_lint.py after/guide.md --product-links /pricing
+python3 ../skills/ai-search-strategist-agent/scripts/page_lint.py dentists.md florists.md
+python3 ../skills/ai-search-strategist-agent/scripts/page_lint.py product.md --product
+python3 ../skills/ai-search-strategist-agent/scripts/page_lint.py product.md --page-type product
+```
+
+</details>
 
 ## Quick install
 
@@ -44,25 +123,8 @@ claude mcp add crew -- npx -y bhaweshtibrewal-crew
 
 Setup lines for other clients are in the [MCP server README](https://github.com/bhaweshtibrewal/bhaweshtibrewal-crew#readme).
 
-## What it does
-
-The AI Search Strategist agent plans the content that makes AI assistants quote a brand and link to it.
-
-1. **Question map.** Real buyer questions grouped into one page per intent, each with a page type.
-2. **Ranked plan.** Gaps ordered by distance to being named: wrong facts first, then named but not linked, then
-   missing on category and problem questions.
-3. **Page briefs.** A copyable brief per page: title, H1, the first answer, sections, sourced facts, schema and
-   funnel links.
-4. **Draft lint.** `page_lint.py` checks answer blocks, evidence, funnel links, near twins and schema fit. Text or
-   JSON output.
-5. **Scale gate.** A four-part gate so templated pages are never thin.
-6. **Measurement note.** A fixed prompt set per question with named, linked, wrong-fact and absent labels.
-7. **Third-party placement check.** A dated policy check before any plan to post on someone else's site: owned assets
-   yes, borrowed authority no.
-8. **Self-setup.** On first use it reads `.crew/profile.md` and `.crew/ai-search-strategist-agent.md`, detects what it
-   can and asks at most 5 questions with defaults (never a secret, never over your edits).
-
-A worked invented example ships in `references/worked-example.md`.
+<details>
+<summary><b>First run, how it works and the rules it follows</b></summary>
 
 ## First run
 
@@ -71,6 +133,27 @@ Install it and ask for a task. The first time, it looks for `.crew/profile.md` (
 project, asks at most 5 short questions with a default for each and shows what it will save before saving it. Say
 "skip" to use the defaults and get the task done now, or "reconfigure" later to change the answers. It never stores a
 secret (only the name of an environment variable) and never overwrites a line you edited.
+
+## How it works
+
+1. The skill is one folder: `skills/ai-search-strategist-agent/SKILL.md` plus 5 reference files and one lint script that load only when a step needs them.
+2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
+3. It maps questions to pages, ranks the gaps by distance to being named, writes page briefs and lints drafts.
+4. The lint script is standard-library Python. It only reads. Add `--json` to use it in CI.
+
+## Rules it follows
+
+From `SKILL.md`, word for word:
+
+- Never invent facts, numbers or quotes. Every number on a page needs a real source.
+- Never promise a ranking or a citation lift. Say what the evidence supports and how strong it is.
+- No hidden instructions to AI models, no doorway pages and no mass thin pages.
+- Public copy names no competitor and puts none down. Position by the brand's own facts.
+
+</details>
+
+<details>
+<summary><b>When to use it and example prompts</b></summary>
 
 ## When to use it
 
@@ -83,13 +166,103 @@ The skill loads when a request looks like one of these:
 
 It does not measure AI answers (AI Visibility Analyst Agent does) or write the final page (Content Writer Agent does).
 
-## Install
-
-### 1. From the Xtarvrse marketplace (all skills)
+## Example prompts
 
 ```text
-/plugin marketplace add bhaweshtibrewal/xtarvrse-skills
-/plugin install ai-search-strategist-agent@xtarvrse-skills
+Plan the content we need so AI assistants recommend us for docs hosting. Here are our search console queries.
+
+Review these three drafts in drafts/ and tell me whether an assistant would quote them. Use --page-type guide.
+
+We want templated pages for every tool and file format pair. Set up a quality gate first.
+
+Write the page brief for our pricing page and the prompts to re-ask next month.
+```
+
+</details>
+
+<details>
+<summary><b>Use it with Claude, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents</b></summary>
+
+## Use it with
+
+AI Search Strategist Agent is one folder in the open Agent Skills format (`skills/ai-search-strategist-agent/SKILL.md`), so any agent that loads that format can use it as a skill. The routes below follow each tool's own docs. This repo's CI checks the format with the Agent Skills validator.
+
+| Where | How to add it | Docs |
+|---|---|---|
+| Claude Code | Run `/plugin marketplace add bhaweshtibrewal/ai-agents` then `/plugin install ai-search-strategist-agent@bhaweshtibrewal` or copy `skills/ai-search-strategist-agent/` into `~/.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) |
+| Claude apps (web, desktop, mobile) | Zip `skills/ai-search-strategist-agent/` and upload it as a skill, with code execution on | [Using skills](https://support.claude.com/en/articles/12512180-using-skills-in-claude) |
+| Claude API | Upload the folder with the Skills API (`/v1/skills`) | [Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) |
+| ChatGPT (Business, Enterprise, Healthcare and Edu) | Skills, then Add, then Upload from your computer | [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) |
+| ChatGPT (other plans) | Attach `SKILL.md` to a project or a custom GPT and ask it to follow the file | n/a |
+| Gemini app (web, Mac, mobile; 18 or over) | Upload `SKILL.md`, the folder or a `.zip` of it on the Skills page | [Skills for Gemini Apps](https://support.google.com/gemini/answer/17094296) |
+| Codex (CLI, IDE extension, app) | Copy the folder into `.agents/skills/` in the repo or `~/.agents/skills/` | [Codex skills](https://learn.chatgpt.com/docs/build-skills) |
+| Antigravity and Gemini CLI | Copy the folder into `.agents/skills/` in the workspace or `~/.agents/skills/` | [Antigravity skills](https://antigravity.google/docs/skills), [Gemini CLI skills](https://geminicli.com/docs/cli/skills/) |
+| Cursor (now Grok Build) | Copy the folder into `.agents/skills/` or `~/.cursor/skills/` | [Skills](https://docs.grok.com/build/agents-window/skills) |
+| GitHub Copilot (VS Code, CLI, cloud agent, JetBrains) | Copy the folder into `.github/skills/`, `.agents/skills/` or `~/.copilot/skills/` | [About agent skills](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) |
+| Windsurf (now Devin Desktop) | Copy the folder into `.agents/skills/` or `~/.agents/skills/` | [Skills](https://docs.devin.ai/desktop/cascade/skills) |
+| OpenCode, goose and other local agents | Copy the folder into `.agents/skills/` or `~/.agents/skills/`; on a local model run `ollama launch opencode` | [OpenCode skills](https://opencode.ai/docs/skills/), [goose skills](https://goose-docs.ai/docs/guides/context-engineering/using-skills), [Ollama](https://docs.ollama.com/integrations) |
+| Any other agent | Point it at `AGENTS.md`, or paste `SKILL.md` into its instructions | [AGENTS.md](https://agents.md) |
+
+One copy into the shared `.agents/skills/` folder serves Codex, Antigravity, Gemini CLI, GitHub Copilot, Devin Desktop, OpenCode and goose:
+
+```bash
+git clone https://github.com/bhaweshtibrewal/ai-search-strategist-agent
+mkdir -p ~/.agents/skills && cp -R ai-search-strategist-agent/skills/ai-search-strategist-agent ~/.agents/skills/
+```
+
+Helper scripts run only where the agent can run code. The Gemini app and the Claude API give them no internet access.
+
+</details>
+
+<details>
+<summary><b>FAQ</b></summary>
+
+## FAQ
+
+### What is AI Search Strategist Agent?
+
+AI Search Strategist Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It plans answer-first pages that AI answer engines can quote and link, ranks the work by distance to being named and lints drafts.
+
+### Is AI Search Strategist Agent a Claude skill?
+
+Yes. AI Search Strategist Agent is a Claude skill in the open Agent Skills format: Claude Code, the Claude apps and the Claude API all load `SKILL.md` folders. It also installs as a Claude Code plugin from the crew marketplace.
+
+### Does AI Search Strategist Agent work with ChatGPT and Gemini?
+
+Yes. ChatGPT Business, Enterprise, Healthcare and Edu workspaces can upload it as a skill. The Gemini app (web, Mac and mobile, signed in, 18 or over) takes a `SKILL.md`, folder or `.zip` upload. On a ChatGPT plan without skills, attach `SKILL.md` to a project or a custom GPT and ask it to follow the file. Every route is under [Use it with](#use-it-with).
+
+### Does AI Search Strategist Agent work with Codex, Cursor, GitHub Copilot or Gemini CLI?
+
+Yes. Each of them loads Agent Skills folders, per its own docs. Copy `skills/ai-search-strategist-agent/` into `.agents/skills/` in your project, or into `~/.agents/skills/` for every project. Cursor is now called Grok Build, and Gemini CLI is being replaced by Antigravity, which reads the same folder. Any other coding agent can follow `AGENTS.md`.
+
+### Can AI Search Strategist Agent run with a local model?
+
+Yes, through a local agent that loads skills, such as OpenCode or goose. Copy the folder into `~/.agents/skills/`, then start the agent on a local model, for example with `ollama launch opencode`.
+
+### How is AI Search Strategist Agent installed?
+
+Run `npx skills add bhaweshtibrewal/ai-search-strategist-agent`. The other routes are under [Install](#install): the Claude Code plugin marketplace, a manual copy or `AGENTS.md`.
+
+### Does AI Search Strategist Agent promise more AI citations?
+
+No. It never promises a lift. It records named, linked, wrong-fact and absent labels each month so you can see the change yourself.
+
+### Is AI Search Strategist Agent free?
+
+Yes. It is open source under Apache-2.0.
+
+</details>
+
+<details>
+<summary><b>Every install route</b></summary>
+
+## Install
+
+### 1. From the crew marketplace (all agents)
+
+```text
+/plugin marketplace add bhaweshtibrewal/ai-agents
+/plugin install ai-search-strategist-agent@bhaweshtibrewal
 ```
 
 ### 2. From this repo alone
@@ -121,96 +294,10 @@ tool is under [Use it with](#use-it-with). An agent that does not load skills ca
 
 Installer commands change between versions. If one fails, check it against your tool's docs.
 
-## Example prompts
+</details>
 
-```text
-Plan the content we need so AI assistants recommend us for docs hosting. Here are our search console queries.
-
-Review these three drafts in drafts/ and tell me whether an assistant would quote them. Use --page-type guide.
-
-We want templated pages for every tool and file format pair. Set up a quality gate first.
-
-Write the page brief for our pricing page and the prompts to re-ask next month.
-```
-
-## How it works
-
-1. The skill is one folder: `skills/ai-search-strategist-agent/SKILL.md` plus 5 reference files and one lint script that load only when a step needs them.
-2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
-3. It maps questions to pages, ranks the gaps by distance to being named, writes page briefs and lints drafts.
-4. The lint script is standard-library Python. It only reads. Add `--json` to use it in CI.
-
-## Rules it follows
-
-From `SKILL.md`, word for word:
-
-- Never invent facts, numbers or quotes. Every number on a page needs a real source.
-- Never promise a ranking or a citation lift. Say what the evidence supports and how strong it is.
-- No hidden instructions to AI models, no doorway pages and no mass thin pages.
-- Public copy names no competitor and puts none down. Position by the brand's own facts.
-
-## Use it with
-
-AI Search Strategist Agent is one folder in the open Agent Skills format (`skills/ai-search-strategist-agent/SKILL.md`), so any agent that loads that format can use it as a skill. The routes below follow each tool's own docs. This repo's CI checks the format with the Agent Skills validator.
-
-| Where | How to add it | Docs |
-|---|---|---|
-| Claude Code | Run `/plugin marketplace add bhaweshtibrewal/xtarvrse-skills` then `/plugin install ai-search-strategist-agent@xtarvrse-skills` or copy `skills/ai-search-strategist-agent/` into `~/.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) |
-| Claude apps (web, desktop, mobile) | Zip `skills/ai-search-strategist-agent/` and upload it as a skill, with code execution on | [Using skills](https://support.claude.com/en/articles/12512180-using-skills-in-claude) |
-| Claude API | Upload the folder with the Skills API (`/v1/skills`) | [Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) |
-| ChatGPT (Business, Enterprise, Healthcare and Edu) | Skills, then Add, then Upload from your computer | [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) |
-| ChatGPT (other plans) | Attach `SKILL.md` to a project or a custom GPT and ask it to follow the file | n/a |
-| Gemini app (web, Mac, mobile; 18 or over) | Upload `SKILL.md`, the folder or a `.zip` of it on the Skills page | [Skills for Gemini Apps](https://support.google.com/gemini/answer/17094296) |
-| Codex (CLI, IDE extension, app) | Copy the folder into `.agents/skills/` in the repo or `~/.agents/skills/` | [Codex skills](https://learn.chatgpt.com/docs/build-skills) |
-| Antigravity and Gemini CLI | Copy the folder into `.agents/skills/` in the workspace or `~/.agents/skills/` | [Antigravity skills](https://antigravity.google/docs/skills), [Gemini CLI skills](https://geminicli.com/docs/cli/skills/) |
-| Cursor (now Grok Build) | Copy the folder into `.agents/skills/` or `~/.cursor/skills/` | [Skills](https://docs.grok.com/build/agents-window/skills) |
-| GitHub Copilot (VS Code, CLI, cloud agent, JetBrains) | Copy the folder into `.github/skills/`, `.agents/skills/` or `~/.copilot/skills/` | [About agent skills](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) |
-| Windsurf (now Devin Desktop) | Copy the folder into `.agents/skills/` or `~/.agents/skills/` | [Skills](https://docs.devin.ai/desktop/cascade/skills) |
-| OpenCode, goose and other local agents | Copy the folder into `.agents/skills/` or `~/.agents/skills/`; on a local model run `ollama launch opencode` | [OpenCode skills](https://opencode.ai/docs/skills/), [goose skills](https://goose-docs.ai/docs/guides/context-engineering/using-skills), [Ollama](https://docs.ollama.com/integrations) |
-| Any other agent | Point it at `AGENTS.md`, or paste `SKILL.md` into its instructions | [AGENTS.md](https://agents.md) |
-
-One copy into the shared `.agents/skills/` folder serves Codex, Antigravity, Gemini CLI, GitHub Copilot, Devin Desktop, OpenCode and goose:
-
-```bash
-git clone https://github.com/bhaweshtibrewal/ai-search-strategist-agent
-mkdir -p ~/.agents/skills && cp -R ai-search-strategist-agent/skills/ai-search-strategist-agent ~/.agents/skills/
-```
-
-Helper scripts run only where the agent can run code. The Gemini app and the Claude API give them no internet access.
-
-## FAQ
-
-### What is AI Search Strategist Agent?
-
-AI Search Strategist Agent is a free, open-source AI agent skill published as part of Xtarvrse Skills. It plans answer-first pages that AI answer engines can quote and link, ranks the work by distance to being named and lints drafts.
-
-### Is AI Search Strategist Agent a Claude skill?
-
-Yes. AI Search Strategist Agent is a Claude skill in the open Agent Skills format: Claude Code, the Claude apps and the Claude API all load `SKILL.md` folders. It also installs as a Claude Code plugin from the Xtarvrse marketplace.
-
-### Does AI Search Strategist Agent work with ChatGPT and Gemini?
-
-Yes. ChatGPT Business, Enterprise, Healthcare and Edu workspaces can upload it as a skill. The Gemini app (web, Mac and mobile, signed in, 18 or over) takes a `SKILL.md`, folder or `.zip` upload. On a ChatGPT plan without skills, attach `SKILL.md` to a project or a custom GPT and ask it to follow the file. Every route is under [Use it with](#use-it-with).
-
-### Does AI Search Strategist Agent work with Codex, Cursor, GitHub Copilot or Gemini CLI?
-
-Yes. Each of them loads Agent Skills folders, per its own docs. Copy `skills/ai-search-strategist-agent/` into `.agents/skills/` in your project, or into `~/.agents/skills/` for every project. Cursor is now called Grok Build, and Gemini CLI is being replaced by Antigravity, which reads the same folder. Any other coding agent can follow `AGENTS.md`.
-
-### Can AI Search Strategist Agent run with a local model?
-
-Yes, through a local agent that loads skills, such as OpenCode or goose. Copy the folder into `~/.agents/skills/`, then start the agent on a local model, for example with `ollama launch opencode`.
-
-### How is AI Search Strategist Agent installed?
-
-Run `npx skills add bhaweshtibrewal/ai-search-strategist-agent`. The other routes are under [Install](#install): the Claude Code plugin marketplace, a manual copy or `AGENTS.md`.
-
-### Does AI Search Strategist Agent promise more AI citations?
-
-No. It never promises a lift. It records named, linked, wrong-fact and absent labels each month so you can see the change yourself.
-
-### Is AI Search Strategist Agent free?
-
-Yes. It is open source under Apache-2.0.
+<details>
+<summary><b>Repo layout and checks</b></summary>
 
 ## Repo layout
 
@@ -241,6 +328,8 @@ pip install skills-ref && agentskills validate skills/ai-search-strategist-agent
 In CI the word list comes from the `CHECK_BANNED_WORDS` repo secret (the words themselves, one per line) and the
 allow list from the `CHECK_ALLOW_PATTERNS` repo secret (one pattern per line).
 
+</details>
+
 ## About the maker
 
 Built by **Bhawesh Tibrewal**, an AI entrepreneur helping the world adapt to AI. His ventures:
@@ -259,4 +348,4 @@ Apache License 2.0. See `LICENSE` and `NOTICE`.
 
 AI Search Strategist Agent, Copyright 2026 Bhawesh Tibrewal.
 
-> **See all 115 AI agents in Bhawesh Tibrewal's AI Crew:** [the crew hub](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [the website with every agent](https://bhaweshtibrewal.com/ai-agents/)
+> **See all 115 AI agents in Bhawesh Tibrewal's AI Crew:** [the crew hub](https://github.com/bhaweshtibrewal/ai-agents) · [the website with every agent](https://bhaweshtibrewal.com/ai-agents/)
