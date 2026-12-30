@@ -36,7 +36,7 @@ Everything here is invented. Company B sells a small tool that turns spreadsheet
 Page: /guides/spreadsheet-to-dashboard      Page type: guide
 Owner: content writer                       Re-ask date: one month after publish
 Title: Turn a spreadsheet into a live dashboard | Company B
-H1: Turn a spreadsheet into a live dashboard in five minutes
+H1: Turn a spreadsheet into a live dashboard in about five minutes
 First question (H2): How do I turn a spreadsheet into a live dashboard?
 Answer: Connect the sheet, pick the columns to chart and share the link. The dashboard refreshes each time the
   sheet changes. Viewers see charts, never formulas.
