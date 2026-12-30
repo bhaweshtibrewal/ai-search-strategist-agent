@@ -1,6 +1,23 @@
-> **Part of Xtarvrse Skills: https://github.com/bhaweshtibrewal/xtarvrse-skills**
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" alt="AI Search Strategist Agent: Map buyer questions to answer-first pages that AI engines cite. A free, open-source AI agent skill from Xtarvrse Skills." width="100%">
+</picture>
 
 # AI Search Strategist Agent: AI agent skill
+
+**Map buyer questions to answer-first pages that AI engines cite**
+
+[![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3B82F6?style=flat-square)](LICENSE) [![version: 0.1.0](https://img.shields.io/badge/version-0.1.0-8B5CF6?style=flat-square)](CHANGELOG.md) [![Checks](https://img.shields.io/github/actions/workflow/status/bhaweshtibrewal/ai-search-strategist-agent/check.yml?style=flat-square&label=checks)](https://github.com/bhaweshtibrewal/ai-search-strategist-agent/actions/workflows/check.yml) [![GitHub stars](https://img.shields.io/github/stars/bhaweshtibrewal/ai-search-strategist-agent?style=flat-square&logo=github&color=E8B25B)](https://github.com/bhaweshtibrewal/ai-search-strategist-agent/stargazers) [![Last commit](https://img.shields.io/github/last-commit/bhaweshtibrewal/ai-search-strategist-agent?style=flat-square&color=10B981)](https://github.com/bhaweshtibrewal/ai-search-strategist-agent/commits/main) [![format: Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-F97316?style=flat-square)](skills/ai-search-strategist-agent/SKILL.md)
+
+**Works with**
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white)
+
+[Install](#quick-install) · [What it does](#what-it-does) · [First run](#first-run) · [Use it with](#use-it-with) · [Examples](#example-prompts) · [When to use it](#when-to-use-it) · [All crew members](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [Connect with Bhawesh](#about-the-maker)
+
+</div>
 
 Plans content that gets a brand quoted and cited by AI answer engines: answer-first page blocks, first-party facts, page types with matching schema, a quality gate for pages at scale and fixes ranked by distance to being named. Use when writing or auditing pages for AI answers.
 
