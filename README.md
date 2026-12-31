@@ -25,22 +25,6 @@ It works in any agent that loads the open Agent Skills format: Claude Code and t
 
 ## What it does
 
-**Which pages do the answers in your field rest on?** Save a few AI answers with their links. The script counts the pages behind them and names
-your next moves:
-
-```text
-$ python3 ../skills/ai-search-strategist-agent/scripts/answer_sources.py answers --brand "Company A" --domain company-a.example --rival rival-desk.example
-PAGES THE ANSWERS REST ON
-  3 question(s), 2 engine(s)  article       practice-weekly.example/best-booking-tools
-  2 question(s), 1 engine(s)  forum         reddit.com/r/Dentistry/comments/abc123/booking
-YOUR NEXT FIVE
-  1. practice-weekly.example/best-booking-tools
-     Open it. Are you missing or wrongly described? Send the author the short note with one fact they can check
-```
-
-Shortened, from `examples/answers/` (invented). For each kind of page there is the honest way in, with the site's own rule and the date it was read.
-With web search the agent asks the first ten questions itself.
-
 <h3>Finds pages that are near twins</h3>
 
 <img align="right" src="assets/row-1.svg" alt="Finds pages that are near twins: a captured run" width="470">
@@ -67,12 +51,28 @@ Name the page type and it tells you when the structured data is missing or is th
 
 **What it won't do:** measuring what AI answers say today (use the [AI Visibility Analyst Agent](https://github.com/bhaweshtibrewal/ai-visibility-analyst-agent)) or robots, sitemaps and llms.txt (use the [SEO Implementation Engineer Agent](https://github.com/bhaweshtibrewal/seo-implementation-engineer-agent)).
 
+<details>
+<summary><b>Everything it does, in full</b></summary>
+
+**Which pages do the answers in your field rest on?** Save a few AI answers with their links. The script counts the pages behind them and names
+your next moves:
+
+```text
+$ python3 ../skills/ai-search-strategist-agent/scripts/answer_sources.py answers --brand "Company A" --domain company-a.example --rival rival-desk.example
+PAGES THE ANSWERS REST ON
+  3 question(s), 2 engine(s)  article       practice-weekly.example/best-booking-tools
+  2 question(s), 1 engine(s)  forum         reddit.com/r/Dentistry/comments/abc123/booking
+YOUR NEXT FIVE
+  1. practice-weekly.example/best-booking-tools
+     Open it. Are you missing or wrongly described? Send the author the short note with one fact they can check
+```
+
+Shortened, from `examples/answers/` (invented). For each kind of page there is the honest way in, with the site's own rule and the date it was read.
+With web search the agent asks the first ten questions itself.
+
 **What the scripts do not see:** `answer_sources.py` counts the links you saved. It does not open the pages and does not know if an answer is
 true. `page_lint.py` checks the shape of a page, not if an answer is true or if an engine will use it.
 It does not see text that JavaScript adds later, headings underlined with `===` or an HTML answer that is not in a `<p>` or `<li>`.
-
-<details>
-<summary><b>Everything it does, in full</b></summary>
 
 The AI Search Strategist agent plans the content that makes AI assistants quote a brand and link to it.
 
