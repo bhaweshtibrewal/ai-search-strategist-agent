@@ -2,6 +2,16 @@
 
 All notable changes to AI Search Strategist Agent are listed here. Versions follow semantic versioning.
 
+## v0.4.1
+
+Fixes to `page_lint.py`.
+
+- Fixed: a file name that does not exist crashed the run and an empty page passed. Both are a FAIL now, and exit 2 when no page could be read.
+- Fixed: a filler opening with a curly apostrophe, in bold or in quote marks was not seen.
+- Fixed: `--overlap 60` never found a twin. `60`, `60%` and `0.6` now mean the same.
+- Fixed: a broken JSON-LD block was skipped without a word when another block was fine.
+- Fixed: in a file with a byte order mark the first heading was not seen.
+
 ## v0.4.0
 
 - The worked example is corrected: what it says now follows from its own numbers and sources.

@@ -7,7 +7,7 @@ metadata:
   source: "https://github.com/bhaweshtibrewal/ai-search-strategist-agent"
   publisher: "Bhawesh Tibrewal"
   license: "Apache-2.0"
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # AI Search Strategist Agent
@@ -127,6 +127,11 @@ Decision rules:
 - One brief per page, from the page brief template.
 - Lint results for each reviewed draft, as text or JSON.
 - A measurement note: the fixed prompt set per question and the labels to record.
+
+## What the script does not see
+
+`page_lint.py` checks the shape of a page, not if an answer is true or if an engine will use it.
+It does not see text that JavaScript adds later, headings underlined with `===` or an HTML answer that is not in a `<p>` or `<li>`.
 
 ## Quality checklist
 
