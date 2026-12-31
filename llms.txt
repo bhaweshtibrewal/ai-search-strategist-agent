@@ -1,6 +1,6 @@
 # AI Search Strategist Agent
 
-> AI Search Strategist Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It plans content that gets a brand quoted and linked by AI answer engines: a buyer question map, answer-first page briefs, first-party facts, page types with matching schema, a quality gate for pages at scale and. Free under Apache-2.0.
+> AI Search Strategist Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. Find the pages that AI answers rest on in your field and an honest way onto each. A script counts the sources in saved answers and names your next five moves. Includes a page linter for answers, evidence, schema and near-twin pages. Free under Apache-2.0.
 
 AI Search Strategist Agent is part of Bhawesh Tibrewal's AI Crew (https://github.com/bhaweshtibrewal/ai-agents).
 Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/ai-search-strategist-agent. Apache-2.0. See NOTICE.
