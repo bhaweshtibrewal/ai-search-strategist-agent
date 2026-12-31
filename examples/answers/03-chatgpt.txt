@@ -1,0 +1,5 @@
+Question: how do I stop patients from missing appointments
+Engine: ChatGPT
+Date: 2026-12-28
+
+Send a reminder two days before and ask for a yes ([Rival Desk](https://rival-desk.example/blog/no-shows)). A thread of practice managers says the same ([Reddit](https://old.reddit.com/r/Dentistry/comments/abc123/booking/?utm_source=chatgpt.com)).

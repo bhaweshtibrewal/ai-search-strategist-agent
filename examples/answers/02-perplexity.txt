@@ -1,0 +1,9 @@
+Question: best booking tool for a small dental practice
+Engine: Perplexity
+Date: 2026-12-28
+
+Rival Desk and Tool C are named most often [1][2]. Company A is a newer choice for one-chair practices [3].
+
+[1] https://practice-weekly.example/best-booking-tools
+[2] https://www.g2.com/categories/dental-scheduling
+[3] https://practice-weekly.example/new-tools-2026

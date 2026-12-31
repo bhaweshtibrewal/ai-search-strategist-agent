@@ -1,0 +1,8 @@
+Question: how do I stop patients from missing appointments
+Engine: Perplexity
+Date: 2026-12-28
+
+Reminders cut missed visits [1]. A deposit helps with repeat cases [2].
+
+[1] https://rival-desk.example/blog/no-shows
+[2] https://practice-weekly.example/deposits

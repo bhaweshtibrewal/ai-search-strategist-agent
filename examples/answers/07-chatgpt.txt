@@ -1,0 +1,5 @@
+Question: what does a dental booking tool cost
+Engine: ChatGPT
+Date: 2026-12-28
+
+Between 20 and 90 a month for small practices, as far as I know.

@@ -1,0 +1,5 @@
+Question: is Company A any good
+Engine: ChatGPT
+Date: 2026-12-28
+
+Company A is a booking tool for dentists. It has no text message reminders, according to one overview ([Practice Weekly](https://practice-weekly.example/best-booking-tools)).

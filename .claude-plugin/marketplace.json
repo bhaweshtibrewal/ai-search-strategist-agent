@@ -1,6 +1,6 @@
 {
   "name": "ai-search-strategist-agent",
-  "description": "Use when you want ChatGPT, Perplexity, Gemini or Google AI answers to quote and link your brand: deciding which pages to write first, writing an answer-first page brief, reviewing a draft for AEO or GEO, turning a product page into something answer engines can lift or checking hundreds of templated pages for thin content. Builds a buyer question map, briefs with sourced facts and matching schema and a plan ranked by how far you are from being named. Includes a page linter for answers, evidence, schema and near-twin pages. Not for measuring what AI answers say today (use ai-visibility-analyst-agent) or robots, sitemaps and llms.txt (use seo-implementation-engineer-agent).",
+  "description": "Use when you want ChatGPT, Perplexity, Gemini or Google AI answers to quote and link your brand: finding which pages the answers in your field rest on and the honest way onto each, deciding which pages to write first, writing an answer-first page brief, reviewing a draft for AEO or GEO, turning a product page into something answer engines can lift or checking hundreds of templated pages for thin content. A script counts the sources in saved answers and names your next five moves. Includes a page linter for answers, evidence, schema and near-twin pages. Not for a scored monthly measurement across engines (use ai-visibility-analyst-agent) or robots, sitemaps and llms.txt (use seo-implementation-engineer-agent).",
   "owner": {
     "name": "Bhawesh Tibrewal"
   },
@@ -8,7 +8,7 @@
     {
       "name": "ai-search-strategist-agent",
       "source": "./",
-      "description": "Use when you want ChatGPT, Perplexity, Gemini or Google AI answers to quote and link your brand: deciding which pages to write first, writing an answer-first page brief, reviewing a draft for AEO or GEO, turning a product page into something answer engines can lift or checking hundreds of templated pages for thin content. Builds a buyer question map, briefs with sourced facts and matching schema and a plan ranked by how far you are from being named. Includes a page linter for answers, evidence, schema and near-twin pages. Not for measuring what AI answers say today (use ai-visibility-analyst-agent) or robots, sitemaps and llms.txt (use seo-implementation-engineer-agent)."
+      "description": "Use when you want ChatGPT, Perplexity, Gemini or Google AI answers to quote and link your brand: finding which pages the answers in your field rest on and the honest way onto each, deciding which pages to write first, writing an answer-first page brief, reviewing a draft for AEO or GEO, turning a product page into something answer engines can lift or checking hundreds of templated pages for thin content. A script counts the sources in saved answers and names your next five moves. Includes a page linter for answers, evidence, schema and near-twin pages. Not for a scored monthly measurement across engines (use ai-visibility-analyst-agent) or robots, sitemaps and llms.txt (use seo-implementation-engineer-agent)."
     }
   ]
 }

@@ -2,6 +2,17 @@
 
 All notable changes to AI Search Strategist Agent are listed here. Versions follow semantic versioning.
 
+## v0.5.0
+
+- New: `answer_sources.py` reads saved AI answers, counts the pages they link and names the next five moves. Tests included.
+- New: `references/first-hour.md` with ten questions to fill in, how to save the answers and the four names in robots.txt to check.
+- New: `references/source-routes.md` says what you may do on each kind of page, with the site's own rule, read on 31 December 2026. Sites that refused
+  to be read are named as not confirmed.
+- Changed: own pages come last, after the pages the answers already rest on.
+- Changed: the research behind this advice is linked and put in proportion.
+- Removed: `references/third-party-placement-check.md`. Its content is in `references/source-routes.md`.
+- `SKILL.md` is shorter and gives a first result before it asks anything.
+
 ## v0.4.1
 
 Fixes to `page_lint.py`.
