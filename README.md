@@ -2,12 +2,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img src="assets/header-light.png" alt="AI Search Strategist Agent: Map buyer questions to answer-first pages that AI engines cite. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
+  <img src="assets/header-light.png" alt="AI Search Strategist Agent: Find the pages that AI answers rest on in your field and an honest way onto each. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # AI Search Strategist Agent: AI agent skill
 
-<h3>Shape your pages so AI answers can quote them, before you publish.</h3>
+<h3>Find the pages that AI answers rest on in your field and an honest way onto each.</h3>
 
 Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
@@ -15,7 +15,7 @@ Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
 <h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">The whole AI crew</a></h3>
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of page_lint.py: seven findings on a vague guide, then none after the rewrite." width="100%"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="A captured run of answer_sources.py: the pages behind seven saved AI answers, counted, then the first moves." width="100%"></picture></p>
 
 </div>
 
@@ -25,9 +25,17 @@ It works in any agent that loads the open Agent Skills format: Claude Code and t
 
 ## What it does
 
+<h3>Wrong facts come first</h3>
+
+<img align="right" src="assets/row-1.svg" alt="Wrong facts come first: quoted from the worked example" width="470">
+
+A false line on a page behind many answers is corrected before a new page is written.
+
+<br clear="all">
+
 <h3>Finds pages that are near twins</h3>
 
-<img align="right" src="assets/row-1.svg" alt="Finds pages that are near twins: a captured run" width="470">
+<img align="right" src="assets/row-2.svg" alt="Finds pages that are near twins: a captured run" width="470">
 
 It compares every pair of pages and names the ones that only swap a word, before you publish hundreds of them.
 
@@ -35,7 +43,7 @@ It compares every pair of pages and names the ones that only swap a word, before
 
 <h3>A product page says its limits</h3>
 
-<img align="right" src="assets/row-2.svg" alt="A product page says its limits: a captured run" width="470">
+<img align="right" src="assets/row-3.svg" alt="A product page says its limits: a captured run" width="470">
 
 It asks a product page to say what the product does not do, so an answer engine does not have to guess.
 
@@ -43,13 +51,13 @@ It asks a product page to say what the product does not do, so an answer engine 
 
 <h3>Schema that fits the page</h3>
 
-<img align="right" src="assets/row-3.svg" alt="Schema that fits the page: a captured run" width="470">
+<img align="right" src="assets/row-4.svg" alt="Schema that fits the page: a captured run" width="470">
 
 Name the page type and it tells you when the structured data is missing or is the wrong kind.
 
 <br clear="all">
 
-**What it won't do:** measuring what AI answers say today (use the [AI Visibility Analyst Agent](https://github.com/bhaweshtibrewal/ai-visibility-analyst-agent)) or robots, sitemaps and llms.txt (use the [SEO Implementation Engineer Agent](https://github.com/bhaweshtibrewal/seo-implementation-engineer-agent)).
+**What it won't do:** a scored monthly measurement across engines (use the [AI Visibility Analyst Agent](https://github.com/bhaweshtibrewal/ai-visibility-analyst-agent)) or robots, sitemaps and llms.txt (use the [SEO Implementation Engineer Agent](https://github.com/bhaweshtibrewal/seo-implementation-engineer-agent)).
 
 <details>
 <summary><b>Everything it does, in full</b></summary>
@@ -97,9 +105,7 @@ wrapped. To repeat them:
 ```bash
 git clone https://github.com/bhaweshtibrewal/ai-search-strategist-agent
 cd ai-search-strategist-agent/examples
-python3 ../skills/ai-search-strategist-agent/scripts/answer_sources.py answers --brand "Company A" --domain company-a.example --rival rival-desk.example
-python3 ../skills/ai-search-strategist-agent/scripts/page_lint.py before/guide.md --product-links /pricing
-python3 ../skills/ai-search-strategist-agent/scripts/page_lint.py after/guide.md --product-links /pricing
+python3 ../skills/ai-search-strategist-agent/scripts/answer_sources.py answers/ --brand "Company A" --domain company-a.example --rival rival-desk.example | sed -n 7,20p
 python3 ../skills/ai-search-strategist-agent/scripts/page_lint.py dentists.md florists.md
 python3 ../skills/ai-search-strategist-agent/scripts/page_lint.py product.md --product
 python3 ../skills/ai-search-strategist-agent/scripts/page_lint.py product.md --page-type product
