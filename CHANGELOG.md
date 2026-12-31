@@ -2,6 +2,12 @@
 
 All notable changes to AI Search Strategist Agent are listed here. Versions follow semantic versioning.
 
+## v0.5.2
+
+- The page has a new title: "AI Search Strategist: give AI answers a reason to quote you". What it runs in stands in the first line under it.
+- New part "Make this agent better": how to report a wrong answer or change the text in the browser, without a terminal.
+- `tools/check_repo.py` is the crew's current copy.
+
 ## v0.5.1
 
 Fixes to `answer_sources.py`, found by an independent review.
