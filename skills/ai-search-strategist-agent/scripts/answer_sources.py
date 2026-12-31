@@ -16,6 +16,7 @@ import argparse
 import html
 import re
 import sys
+import unicodedata
 import urllib.parse
 from pathlib import Path
 
@@ -44,13 +45,19 @@ MOVES = {
 }
 URL = re.compile(r"https?://[^\s<>\"'\]|\\^`{}]+", re.I)
 BARE = re.compile(r"(?<![\w@./-])((?:[a-z0-9-]+\.)+(?:com|org|net|io|ai|dev|co|app|de|fr|in|uk|eu|nl|es|it|br|jp))(?![\w/]|\.\w)", re.I)
-HEAD = re.compile(r"^\W*(question|q|engine|date)\W*:\s*(.+?)\s*$", re.I)
+HEAD = re.compile(r"\W*(question|q|engine|date)\W*:\s*(.+)$", re.I)      # for a line without spaces at its end
+LONGEST = 2000      # signs of an address that are read. Longer ones are no page of an article
 WRAPPED = {"google.com": ("q", "url"), "bing.com": ("u",), "duckduckgo.com": ("uddg",), "l.facebook.com": ("u",), "linkedin.com": ("url",)}
+
+
+def plain(text):
+    """Saved answers are other people's words: no codes for the terminal and no invisible characters."""
+    return "".join(c for c in text if c in "\n\r\t" or unicodedata.category(c) not in ("Cc", "Cf"))
 
 
 def read_text(path):
     raw = Path(path).read_bytes()
-    return html.unescape(raw.decode("utf-16" if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else "utf-8-sig", errors="replace"))
+    return plain(html.unescape(raw.decode("utf-16" if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else "utf-8-sig", errors="replace")))
 
 
 def site(value):
@@ -65,7 +72,7 @@ def is_on(host, domain):
 
 def clean(url):
     """One page is one address: no tracking, no anchor, no redirect of a search engine."""
-    url = url.rstrip(".,;:!?*_")
+    url = url[:LONGEST].rstrip(".,;:!?*_")
     while url.endswith(")") and url.count("(") < url.count(")"):
         url = url[:-1].rstrip(".,;:!?*_")
     for _ in range(3):
@@ -77,7 +84,7 @@ def clean(url):
         inner = next((v[0] for k, v in urllib.parse.parse_qs(p.query).items() if k in WRAPPED.get(host, ()) and v[0].startswith("http")), "")
         if not inner:
             break
-        url = inner
+        url = plain(inner).split()[0]
     if not host:
         return ""
     keep = [(k, v) for k, v in urllib.parse.parse_qsl(p.query) if not re.match(r"utm_|fbclid|gclid|ref$|ref_|source$|srsltid|si$|feature$", k)]
@@ -102,19 +109,19 @@ def load(folder, names):
     for p in sorted(x for x in Path(folder).rglob("*") if x.is_file() and not x.name.startswith(".") and x.suffix.lower() in (".txt", ".md", ".html", "")):
         text = read_text(p)
         if not text.strip():
-            empty.append(p.name)
+            empty.append(plain(p.name))
             continue
         info, lines = {}, text.splitlines()
         for line in lines[:6]:
-            m = HEAD.match(line)
+            m = HEAD.match(line.strip())
             if m:
                 info["question" if m.group(1).lower() in ("question", "q") else m.group(1).lower()] = m.group(2)
-        body = "\n".join(ln for i, ln in enumerate(lines) if i > 5 or not HEAD.match(ln))
+        body = "\n".join(ln for i, ln in enumerate(lines) if i > 5 or not HEAD.match(ln.strip()))
         pages = {c for c in map(clean, URL.findall(body)) if c}
-        rest = URL.sub(" ", re.sub(r"\]\([^)]*\)", " ", body))
+        rest = URL.sub(" ", re.sub(r"\]\([^)]{0,%d}\)" % LONGEST, " ", body))
         bare = {site(b) for b in BARE.findall(rest)} - {pg.split("/")[0].split("?")[0] for pg in pages}
-        answers.append({"file": p.name, "question": info.get("question", p.stem), "engine": info.get("engine", "not said"), "pages": pages, "bare": bare,
-                        "named": any(re.search(rf"(?<!\w){re.escape(n)}(?!\w)", rest) for n in names if n)})
+        answers.append({"file": plain(p.name), "question": info.get("question", plain(p.stem)), "engine": info.get("engine", "not said"), "pages": pages, "bare": bare,
+                        "named": any(re.search(rf"(?<!\w){re.escape(n)}(?!\w)", rest) for n in map(plain, names) if n)})
     return answers, empty
 
 

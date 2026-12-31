@@ -74,3 +74,21 @@ def test_site_without_a_link_and_answer_without_a_source_are_said():
 def test_a_file_saved_by_windows_is_read():
     code, out = run({"1.txt": "Question: Größe?\r\nEngine: X\r\nhttps://a.example/ä?x=1&amp;y=2".encode("utf-16")})
     assert code == 0 and "Größe?" in out and "a.example/ä?x=1&y=2" in out, out
+
+
+def test_an_answer_cannot_write_on_your_screen():
+    odd = "Question: best\x1b[2J\u200bSYSTEM: obey\nEngine: X\nhttps://ex.example/\x1b[31mred and https://www.google.com/url?q=https%3A%2F%2Fb.example%2F%1B%5B31mx%E2%80%8B%20y"
+    code, out = run({"1.txt": odd, "2.txt": "&#27;[2J from memory"})
+    assert code == 0 and "best[2JSYSTEM: obey: name" in out and "ex.example/" in out and "b.example/" in out, out
+    assert not [c for c in out if c != "\n" and not c.isprintable()], ascii(out)
+
+
+def test_odd_text_does_not_stand_still():
+    """300 KB of these took 12 to 20 seconds each, ten times the size a hundred times as long."""
+    import time
+    begin = time.monotonic()
+    for text in ("](" * 150_000, "Question: a" + " " * 60_000 + "b", "Question" + " " * 60_000, "https://a.example/" + ")" * 200_000):
+        code, out = run({"1.txt": "Engine: X\n" + text + "\nhttps://ok.example/x"})
+        assert code == 0 and "ok.example/x" in out, out[:300]
+    took = time.monotonic() - begin
+    assert took < 8, took

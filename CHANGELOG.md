@@ -2,6 +2,14 @@
 
 All notable changes to AI Search Strategist Agent are listed here. Versions follow semantic versioning.
 
+## v0.5.1
+
+Fixes to `answer_sources.py`, found by an independent review.
+
+- Fixed: codes for the terminal and invisible characters in a saved answer went to your screen unchanged. They are dropped now, also from
+  addresses and file names.
+- Fixed: some odd text, such as a very long row of brackets or spaces, kept the script busy for 10 to 20 seconds. It takes under a second.
+
 ## v0.5.0
 
 - New: `answer_sources.py` reads saved AI answers, counts the pages they link and names the next five moves. Tests included.
