@@ -2,6 +2,11 @@
 
 All notable changes to AI Search Strategist Agent are listed here. Versions follow semantic versioning.
 
+## v0.5.4
+
+- `page_lint.py` no longer takes a comment line in a Markdown code block for a heading. Before, a shell comment such as `# install` gave a false warning about two H1 headings.
+- `answer_sources.py` reads a bold header written as `**Question:** text`. Before, the question kept the stars, so one question was counted as two.
+
 ## v0.5.3
 
 - The public text no longer names specific AI tools: it says any AI assistant or agent.

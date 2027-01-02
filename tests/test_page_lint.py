@@ -110,3 +110,9 @@ def test_scripts_run_with_no_crew_folder():
             assert r.returncode == 0, (s.name, r.stderr)
         assert not os.path.exists(".crew")
     _in_empty_dir(body)
+
+
+def test_comment_in_a_code_block_is_not_a_heading():
+    code = GOOD.replace("## What does Example not do?", "```bash\n# install it\n## what does this line do?\nexample build\n```\n\n## What does Example not do?")
+    found = pl.lint_page(code, ["/pricing"], product=True)
+    assert not any("H1" in m or "what does this line do" in m for _, m in found), found

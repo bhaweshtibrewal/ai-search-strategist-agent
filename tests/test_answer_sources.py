@@ -92,3 +92,9 @@ def test_odd_text_does_not_stand_still():
         assert code == 0 and "ok.example/x" in out, out[:300]
     took = time.monotonic() - begin
     assert took < 8, took
+
+
+def test_bold_header_with_the_colon_inside_is_the_same_question():
+    code, out = run({"1.md": "**Question:** best booking tool\n**Engine:** ChatGPT\n\nTry https://a.example/x\n",
+                     "2.md": "Question: best booking tool\nEngine: Gemini\n\nTry https://a.example/x\n"})
+    assert code == 0 and "2 answer(s) to 1 question(s) from 2 engine(s)" in out and "**" not in out, out

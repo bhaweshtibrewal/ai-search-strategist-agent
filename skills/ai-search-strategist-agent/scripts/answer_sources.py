@@ -45,7 +45,7 @@ MOVES = {
 }
 URL = re.compile(r"https?://[^\s<>\"'\]|\\^`{}]+", re.I)
 BARE = re.compile(r"(?<![\w@./-])((?:[a-z0-9-]+\.)+(?:com|org|net|io|ai|dev|co|app|de|fr|in|uk|eu|nl|es|it|br|jp))(?![\w/]|\.\w)", re.I)
-HEAD = re.compile(r"\W*(question|q|engine|date)\W*:\s*(.+)$", re.I)      # for a line without spaces at its end
+HEAD = re.compile(r"\W*(question|q|engine|date)\W*:[\s*_]*(.+)$", re.I)      # for a line without spaces at its end
 LONGEST = 2000      # signs of an address that are read. Longer ones are no page of an article
 WRAPPED = {"google.com": ("q", "url"), "bing.com": ("u",), "duckduckgo.com": ("uddg",), "l.facebook.com": ("u",), "linkedin.com": ("url",)}
 

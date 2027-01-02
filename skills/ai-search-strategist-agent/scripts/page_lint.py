@@ -68,9 +68,11 @@ def to_blocks(text: str) -> list[tuple[str, str]]:
             body = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", m.group(2))).split())
             out.append(("p" if tag in ("p", "li") else ("h1" if tag == "h1" else "h2"), body))
         return out
-    out, para = [], []
+    out, para, fence = [], [], False
     for line in text.splitlines() + [""]:
-        h = re.match(r"^(#{1,6})\s+(.*)", line)
+        if line.lstrip().startswith(("```", "~~~")):
+            fence = not fence
+        h = None if fence else re.match(r"^(#{1,6})\s+(.*)", line)
         if h or not line.strip():
             if para:
                 out.append(("p", " ".join(para)))
